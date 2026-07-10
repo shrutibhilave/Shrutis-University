@@ -1,5 +1,5 @@
-Shruti's University — Summer Research Program Mini Site
-
+**Shruti's University — Summer Research Program Mini Site
+**
 
 shrutis-university/
 ├── wp-content/plugins/scholarship-plugin/
@@ -11,17 +11,17 @@ shrutis-university/
 
 
 
-Site structure & pages
+**Site structure & pages
+**
 
-
-Home — hero section (heading, subheading, hero image, CTA buttons to
+**Home** — hero section (heading, subheading, hero image, CTA buttons to
 Apply and Meet Our Faculty) using the theme's Front Page template.
 Primary nav in the header; footer repeats the same links plus a mailing
 address for redundancy on longer pages.
-About the Program — descriptive copy explaining the program's format,
+**About the Program **— descriptive copy explaining the program's format,
 duration, and goals, plus a full-width photo of students collaborating to
 reinforce the hands-on, collaborative framing of the copy.
-Team (the ACF-powered page) — a custom post type, team_members,
+**Team** (the ACF-powered page) — a custom post type, team_members,
 with an ACF field group ("Faculty Details") attached to it. Fields:
 
 faculty_image (image)
@@ -45,8 +45,8 @@ program coordinator) for prospective applicants with questions.
 
 
 
-Custom plugin: Scholarship Banner
-
+**Custom plugin: Scholarship Banner
+**
 Rather than hard-coding a scholarship announcement directly into page
 content (which means editing page content and re-formatting every time the
 message changes or funding availability changes), this plugin adds:
@@ -64,8 +64,8 @@ a one-field settings change rather than a page edit.
 
 
 
-How to run locally
-
+**How to run locally
+**
 Import the site into Local local WP install.
 Activate the Scholarship Banner plugin from Plugins.
 Go to Settings > Scholarship Banner and set the message text /
