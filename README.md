@@ -71,3 +71,6 @@ Import the ACF field group via Custom Fields > Tools > Import if it
 isn't already attached to the team_members CPT.
 Confirm the team_members CPT is registered (via CPT UI or code) with
 has_archive: true.
+
+**CampusPress Deployment Notes**
+If this site were deployed on CampusPress instead of standard WordPress, the core functionality remains unchanged: ACF field groups, the team_members custom post type, and Gutenberg Query Loop blocks are all CampusPress-approved. However, the custom Scholarship Banner plugin would require submission through CampusPress's SVN folder for review and approval before deployment. Once approved, it functions identically. Additionally, direct plugin uploads and server access via FTP would be replaced by CampusPress's managed workflow, meaning iterative testing happens locally but production changes go through their change-management process rather than instant uploads.
