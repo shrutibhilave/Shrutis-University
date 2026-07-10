@@ -1,0 +1,51 @@
+# WordPress core files
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/wp-config.php
+!/wp-content/
+
+# Uploads and cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup*/
+wp-content/upgrade/
+wp-content/blogs.dir/
+
+# Third-party plugins/themes you didn't write (optional — remove if you want to track them)
+wp-content/plugins/*
+!wp-content/plugins/your-custom-plugin-name/
+wp-content/themes/twenty*/
+
+# Local by Flywheel specific
+.ddev/
+local-backups/
+.localstorage
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and debug
+*.log
+debug.log
+error_log
+
+# Node/build artifacts (if you use any build tools)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Environment/config secrets
+.env
+.env.local
+wp-config-local.php

@@ -1,0 +1,1304 @@
+# Copyright (C) 2026 Abu Turab
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: School Classroom 3.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/school-classroom\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-07T18:41:43+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: school-classroom\n"
+
+#. Theme Name of the theme
+#: style.css
+#: core/block-patterns.php:13
+#: notice-getstart/alpha-getstart.php:248
+#: patterns/footer-default.php:14
+msgid "School Classroom"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.thealphablocks.com/themes/school-classroom/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "The School Classroom Theme is a modern and adaptable digital solution designed to support Primary Schools in building a welcoming and informative online presence that reflects their academic values. Its clean structure works seamlessly for Elementary Schools that want to present curriculum details, activities, and announcements in an organized manner. Middle Schools can use the flexible layout to highlight programs, schedules, and student achievements, while High Schools benefit from sections dedicated to academics, extracurricular activities, and admissions. Created to serve a wide range of Educational Institutions, the design allows clear communication of goals, policies, and learning resources. Teachers can share classroom updates, assignments, and learning materials through structured content areas that encourage engagement. School Districts will find the scalable layout ideal for managing multiple campuses, updates, and community information. Private Schools can emphasize their unique approach to education, while Public Schools can use the platform to share transparent information and timely notices. Tutor Centers benefit from sections dedicated to courses, schedules, and enrollment inquiries, and Learning Centers can promote skill-based programs and workshops effectively. Preschools can create a friendly, parent-focused experience with visual galleries and activity highlights, while Daycares can share care programs, safety information, and daily routines with ease. Academies can showcase specialized training, faculty profiles, and achievements through professional layouts. Fully responsive and optimized for fast performance, the theme ensures smooth access across devices. Customization options allow schools to tailor colors, layouts, and content effortlessly, while compatibility with learning management, form, event, and SEO plugins adds functionality. Overall, School Classroom delivers a secure, engaging, and professional platform that strengthens communication, supports learning, and enhances trust within the educational community."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Abu Turab"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.thealphablocks.com/"
+msgstr ""
+
+#: animation-setting.php:17
+msgid "Theme Settings"
+msgstr ""
+
+#: animation-setting.php:34
+msgid "Animation Settings"
+msgstr ""
+
+#: animation-setting.php:41
+msgid "Enable Animations"
+msgstr ""
+
+#: core/section-pro/customizer.php:73
+msgid "School Classroom Pro"
+msgstr ""
+
+#: core/section-pro/customizer.php:74
+msgid "Upgrade Pro"
+msgstr ""
+
+#: core/section-pro/customizer.php:76
+msgid "Get 25+ Themes @$59"
+msgstr ""
+
+#: functions.php:33
+msgid "https://www.themescarts.com/products/solar-wordpress-theme/"
+msgstr ""
+
+#: functions.php:34
+msgid "https://www.themescarts.com/products/school-classroom/"
+msgstr ""
+
+#: functions.php:63
+msgid "Primary Navigation"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:185
+msgid "How do I install and activate this theme?"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:186
+msgid "You can install the theme by going to Appearance > Themes > Add New, then upload the theme ZIP file and click Install. Once installed, click Activate to start using the theme."
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:189
+msgid "Can I change the site logo and title?"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:190
+msgid "Yes, you can update the logo, site title, and tagline by going to Appearance > Editor > Site Settings > General. From there, you can upload a custom logo and edit your site information."
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:193
+msgid "Does this theme support WooCommerce?"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:194
+msgid "Yes, the theme is fully compatible with WooCommerce. Once WooCommerce is installed and activated, you can add products, create a shop page, and customize the store layout."
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:197
+msgid "How can I adjust the colors and fonts?"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:198
+msgid "You can customize colors and fonts by going to Appearance > Editor > Styles. Use the typography and color settings to match your brand style."
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:201
+msgid "Is this theme mobile responsive?"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:202
+msgid "Yes, the theme is fully responsive and optimized for mobile, tablet, and desktop devices."
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:239
+msgid "Dismiss"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:253
+msgid "Welcome, and thank you for choosing School Classroom! We’re thrilled to have you on board. Explore the features and customization options to make your website stylish, professional, and uniquely yours."
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:262
+msgid "Theme Info Page"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:266
+#: notice-getstart/page-theme-info.php:29
+msgid "Buy Now"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:269
+#: notice-getstart/page-theme-info.php:32
+#: notice-getstart/page-theme-info.php:246
+msgid "Get All Themes"
+msgstr ""
+
+#: notice-getstart/alpha-getstart.php:272
+#: notice-getstart/page-theme-info.php:35
+msgid "Live Demo"
+msgstr ""
+
+#: notice-getstart/class-info.php:80
+msgid "School Classroom Info"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:16
+msgid "Welcome to School Classroom"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:20
+msgid "School Classroom is designed to give your website a bold, elegant, and professional look—ready to launch in just a few clicks."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:38
+msgid "Documentation"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:57
+msgid "Premium Theme"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:75
+msgid "Responsive Design"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:80
+msgid "Your website adapts to all screen sizes for seamless viewing experience."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:91
+msgid "Demo Import"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:96
+msgid "Our themes has one-click demo import making it easier to launch website."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:107
+msgid ""
+"Cross Browser Compatible\n"
+"\t\t\t\t\t\t\t\t\t"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:113
+msgid "Runs smoothly across all major browsers for consistent site experience."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:124
+msgid "Easy Customization"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:129
+msgid "Quickly personalize fonts, colors, and layouts using simple customization panel."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:142
+#: patterns/footer-default.php:36
+msgid "Quick Links"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:148
+msgid "Edit Header"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:151
+msgid "Edit Footer"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:154
+msgid "Edit Sidebar"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:159
+msgid "Edit Blog Home"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:163
+msgid "All Template Parts"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:166
+msgid "Edit Frontpage"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:169
+msgid "Edit Archive Page"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:172
+msgid "All Templates"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:189
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:226
+msgid "Buy Premium Theme"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:231
+msgid "Our Premium WordPress Themes are crafted to deliver powerful design, seamless performance, and full customization options—perfect for building stunning, professional websites with ease."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:235
+msgid "Buy Now $40"
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:251
+msgid "Whether you need a website for a blog, business, portfolio, or online store, this WP Theme Bundle provides everything you need for a visually appealing and fully functional site."
+msgstr ""
+
+#: notice-getstart/page-theme-info.php:255
+msgid "Get All Block Themes $59"
+msgstr ""
+
+#: patterns/archive-header-with-background.php
+msgctxt "Pattern title"
+msgid "Archive Header With Background"
+msgstr ""
+
+#: patterns/cover-with-post-title.php
+msgctxt "Pattern title"
+msgid "Cover With Post Title"
+msgstr ""
+
+#: patterns/cover-with-search-title.php
+msgctxt "Pattern title"
+msgid "Cover With Search Title"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Default Footer"
+msgstr ""
+
+#: patterns/footer-default.php:46
+#: patterns/sidebar.php:82
+msgid "Archive"
+msgstr ""
+
+#: patterns/footer-default.php:56
+msgid "Recent Blog"
+msgstr ""
+
+#: patterns/footer-default.php:66
+msgid "School Classroom WordPress Theme"
+msgstr ""
+
+#: patterns/footer-default.php:66
+msgid " Powered By WordPress Theme"
+msgstr ""
+
+#: patterns/front-page.php
+msgctxt "Pattern title"
+msgid "Front Page"
+msgstr ""
+
+#: patterns/front-page.php:15
+#: patterns/front-page.php:75
+msgid "Empowering Student"
+msgstr ""
+
+#: patterns/front-page.php:15
+#: patterns/front-page.php:75
+msgid "From"
+msgstr ""
+
+#: patterns/front-page.php:15
+#: patterns/front-page.php:75
+msgid "Small Age"
+msgstr ""
+
+#: patterns/front-page.php:15
+#: patterns/front-page.php:75
+msgid "Towards vision"
+msgstr ""
+
+#: patterns/front-page.php:19
+#: patterns/front-page.php:79
+msgid "Lorem Ipsum & is simply dummy text of the printing and "
+msgstr ""
+
+#: patterns/front-page.php:19
+#: patterns/front-page.php:49
+#: patterns/front-page.php:79
+msgid "typesetting industry."
+msgstr ""
+
+#: patterns/front-page.php:24
+#: patterns/front-page.php:54
+#: patterns/front-page.php:84
+msgid "Enroll Now"
+msgstr ""
+
+#: patterns/front-page.php:28
+#: patterns/front-page.php:58
+#: patterns/front-page.php:88
+msgid "Visit Campus"
+msgstr ""
+
+#: patterns/front-page.php:45
+msgid "Inspiring Children Early to"
+msgstr ""
+
+#: patterns/front-page.php:45
+msgid "Chase Their"
+msgstr ""
+
+#: patterns/front-page.php:45
+msgid "Vision"
+msgstr ""
+
+#: patterns/front-page.php:49
+msgid "Lorem Ipsum & is simply dummy text of the printing and"
+msgstr ""
+
+#: patterns/front-page.php:107
+msgid "Our Events"
+msgstr ""
+
+#: patterns/front-page.php:111
+msgid "Our Upcoming Events"
+msgstr ""
+
+#: patterns/front-page.php:119
+msgid "All"
+msgstr ""
+
+#: patterns/front-page.php:125
+msgid "Maths"
+msgstr ""
+
+#: patterns/front-page.php:131
+msgid "Science"
+msgstr ""
+
+#: patterns/front-page.php:137
+msgid "English"
+msgstr ""
+
+#: patterns/front-page.php:143
+msgid "Social"
+msgstr ""
+
+#: patterns/front-page.php:158
+#: patterns/front-page.php:252
+#: patterns/front-page.php:282
+#: patterns/front-page.php:312
+#: patterns/front-page.php:346
+#: patterns/front-page.php:376
+#: patterns/front-page.php:406
+#: patterns/front-page.php:470
+#: patterns/front-page.php:500
+#: patterns/front-page.php:534
+#: patterns/front-page.php:564
+#: patterns/front-page.php:594
+msgid "Science & Innovation Fair"
+msgstr ""
+
+#: patterns/front-page.php:162
+#: patterns/front-page.php:192
+#: patterns/front-page.php:222
+#: patterns/front-page.php:256
+#: patterns/front-page.php:380
+#: patterns/front-page.php:568
+msgid "Lorem Ipsum & is simply dummy text "
+msgstr ""
+
+#: patterns/front-page.php:162
+#: patterns/front-page.php:192
+#: patterns/front-page.php:222
+#: patterns/front-page.php:256
+#: patterns/front-page.php:286
+#: patterns/front-page.php:316
+#: patterns/front-page.php:350
+#: patterns/front-page.php:380
+#: patterns/front-page.php:410
+#: patterns/front-page.php:444
+#: patterns/front-page.php:474
+#: patterns/front-page.php:504
+#: patterns/front-page.php:538
+#: patterns/front-page.php:568
+#: patterns/front-page.php:598
+msgid "of the printing and industry."
+msgstr ""
+
+#: patterns/front-page.php:168
+#: patterns/front-page.php:198
+#: patterns/front-page.php:228
+#: patterns/front-page.php:292
+#: patterns/front-page.php:322
+#: patterns/front-page.php:356
+#: patterns/front-page.php:386
+#: patterns/front-page.php:416
+#: patterns/front-page.php:450
+#: patterns/front-page.php:480
+#: patterns/front-page.php:510
+#: patterns/front-page.php:544
+#: patterns/front-page.php:574
+#: patterns/front-page.php:604
+msgid "Read More"
+msgstr ""
+
+#: patterns/front-page.php:173
+#: patterns/front-page.php:203
+#: patterns/front-page.php:233
+#: patterns/front-page.php:267
+#: patterns/front-page.php:297
+#: patterns/front-page.php:327
+#: patterns/front-page.php:361
+#: patterns/front-page.php:391
+#: patterns/front-page.php:421
+#: patterns/front-page.php:455
+#: patterns/front-page.php:485
+#: patterns/front-page.php:515
+#: patterns/front-page.php:549
+#: patterns/front-page.php:579
+#: patterns/front-page.php:609
+msgid "28/05"
+msgstr ""
+
+#: patterns/front-page.php:188
+msgid "Knowledge Week"
+msgstr ""
+
+#: patterns/front-page.php:218
+msgid "Quiz Bowl Tournament"
+msgstr ""
+
+#: patterns/front-page.php:262
+msgid "Read More "
+msgstr ""
+
+#: patterns/front-page.php:286
+#: patterns/front-page.php:316
+#: patterns/front-page.php:350
+#: patterns/front-page.php:410
+#: patterns/front-page.php:444
+#: patterns/front-page.php:474
+#: patterns/front-page.php:504
+#: patterns/front-page.php:538
+#: patterns/front-page.php:598
+msgid "Lorem Ipsum & is simply dummy text"
+msgstr ""
+
+#: patterns/front-page.php:440
+msgid "Science &  Innovation Fair"
+msgstr ""
+
+#: patterns/front-page.php:627
+msgid "OUR STORY"
+msgstr ""
+
+#: patterns/front-page.php:631
+msgid "How to get started"
+msgstr ""
+
+#: patterns/front-page.php:646
+msgid "School Started"
+msgstr ""
+
+#: patterns/front-page.php:655
+#: patterns/front-page.php:727
+msgid "15/02/2015"
+msgstr ""
+
+#: patterns/front-page.php:670
+msgid "Reached 2k+ Student"
+msgstr ""
+
+#: patterns/front-page.php:679
+msgid "15/02/2016"
+msgstr ""
+
+#: patterns/front-page.php:694
+msgid "Best Teachers"
+msgstr ""
+
+#: patterns/front-page.php:703
+msgid "15/02/2018"
+msgstr ""
+
+#: patterns/front-page.php:718
+msgid "Win Multiple Award"
+msgstr ""
+
+#: patterns/front-page.php:748
+msgid "Our Video"
+msgstr ""
+
+#: patterns/front-page.php:752
+msgid "Lets Check Our Latest"
+msgstr ""
+
+#: patterns/front-page.php:752
+msgid "Video Of Or School"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "Lorem Ipsum & is simply dummy text of the printing"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "and typesetting industry. Lorem Ipsum has been the"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "industry s standard dummy text ever since the 1500s,"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "when an unknown printer took a galley of type"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "and scrambled it to make a type specimen book. It has"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "survived not only five centuries, but also the leap into"
+msgstr ""
+
+#: patterns/front-page.php:756
+msgid "electronic ty"
+msgstr ""
+
+#: patterns/front-page.php:760
+msgid "pesetting, remaining essentially"
+msgstr ""
+
+#: patterns/front-page.php:760
+msgid "unchanged."
+msgstr ""
+
+#: patterns/front-page.php:765
+msgid "Know More"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Default Header"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404"
+msgstr ""
+
+#: patterns/hidden-404.php:14
+msgid "404"
+msgstr ""
+
+#: patterns/hidden-404.php:18
+msgid "Theres Nothing Here"
+msgstr ""
+
+#: patterns/hidden-404.php:22
+msgid "Maybe the page you are looking for is not found or never existed."
+msgstr ""
+
+#: patterns/latest-news.php
+msgctxt "Pattern title"
+msgid "Latest News"
+msgstr ""
+
+#: patterns/latest-news.php:12
+msgid "Our blog"
+msgstr ""
+
+#: patterns/latest-news.php:16
+msgid "Latest News &amp; Update"
+msgstr ""
+
+#: patterns/latest-news.php:38
+msgid "View All News"
+msgstr ""
+
+#: patterns/page-title.php
+msgctxt "Pattern title"
+msgid "Page Title"
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Primary Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:16
+msgid "Williams Brown"
+msgstr ""
+
+#: patterns/sidebar.php:20
+msgid "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor, alias aspernatur quam voluptates sint, dolore doloribus voluptas labore temporibus earum eveniet, reiciendis."
+msgstr ""
+
+#: patterns/sidebar.php:41
+msgid "Latest Posts"
+msgstr ""
+
+#: patterns/sidebar.php:64
+msgid "Categories"
+msgstr ""
+
+#: patterns/sidebar.php:102
+msgid "Tags"
+msgstr ""
+
+#: patterns/sidebar.php:120
+msgid "Social Links"
+msgstr ""
+
+#: styles/blocks/031-lead-1.json
+msgctxt "Style variation name"
+msgid "Lead"
+msgstr ""
+
+#: styles/blocks/032-lead-2.json
+msgctxt "Style variation name"
+msgid "Lead 2"
+msgstr ""
+
+#: styles/blocks/033-lead-3.json
+msgctxt "Style variation name"
+msgid "Lead 3"
+msgstr ""
+
+#: styles/blocks/041-label-1.json
+msgctxt "Style variation name"
+msgid "Label"
+msgstr ""
+
+#: styles/blocks/042-label-2.json
+msgctxt "Style variation name"
+msgid "Label 2"
+msgstr ""
+
+#: styles/blocks/061-summary-1.json
+msgctxt "Style variation name"
+msgid "Summary"
+msgstr ""
+
+#: styles/blocks/062-summary-2.json
+msgctxt "Style variation name"
+msgid "Summary 2"
+msgstr ""
+
+#: styles/blocks/101-kicker-1.json
+msgctxt "Style variation name"
+msgid "Kicker"
+msgstr ""
+
+#: styles/blocks/102-kicker-2.json
+msgctxt "Style variation name"
+msgid "Kicker 2"
+msgstr ""
+
+#: styles/blocks/103-kicker-3.json
+msgctxt "Style variation name"
+msgid "Kicker 3"
+msgstr ""
+
+#: styles/blocks/104-kicker-4.json
+msgctxt "Style variation name"
+msgid "Kicker 4"
+msgstr ""
+
+#: styles/blocks/111-genre-1.json
+msgctxt "Style variation name"
+msgid "Genre"
+msgstr ""
+
+#: styles/blocks/121-cue-1.json
+msgctxt "Style variation name"
+msgid "Cue"
+msgstr ""
+
+#: styles/blocks/122-cue-2.json
+msgctxt "Style variation name"
+msgid "Cue 2"
+msgstr ""
+
+#: styles/blocks/123-cue-3.json
+msgctxt "Style variation name"
+msgid "Cue 3"
+msgstr ""
+
+#: styles/blocks/1020-woo-catalog-sorting.json
+msgctxt "Style variation name"
+msgid "Accent"
+msgstr ""
+
+#: styles/blocks/1021-woo-catalog-sorting-3.json
+msgctxt "Style variation name"
+msgid "Accent Mini"
+msgstr ""
+
+#: styles/blocks/1022-woo-catalog-sorting-2.json
+msgctxt "Style variation name"
+msgid "Light"
+msgstr ""
+
+#: styles/blocks/1023-woo-catalog-sorting-4.json
+msgctxt "Style variation name"
+msgid "Light Mini"
+msgstr ""
+
+#: styles/blocks/button-outline.json
+msgctxt "Style variation name"
+msgid "Outline"
+msgstr ""
+
+#: styles/blocks/categories-1.json
+msgctxt "Style variation name"
+msgid "Stripe"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+msgctxt "Style variation name"
+msgid "Amber Flame"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/mint.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/sunset.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/mint.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/sunset.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/mint.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/sunset.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Body Text"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary Background"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/mint.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/sunset.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Text Link"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/mint.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/sunset.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Tertiary"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Input Field"
+msgstr ""
+
+#: styles/color/Amber Flame.json
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/mint.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: styles/color/sunset.json
+#: styles/color/Tangerine Glow.json
+#: theme.json
+msgctxt "Gradient name"
+msgid "Primary Gradient"
+msgstr ""
+
+#: styles/color/blue.json
+msgctxt "Style variation name"
+msgid "Blue"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Boulder"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "coffee"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Cyan"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Blue"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Sky Blue"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Green"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Lite Green"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Purple"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Purple"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Orange"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Lite Red"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Hexadecimal"
+msgstr ""
+
+#: styles/color/blue.json
+#: styles/color/green.json
+#: styles/color/orange.json
+#: styles/color/purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Pink"
+msgstr ""
+
+#: styles/color/green.json
+msgctxt "Style variation name"
+msgid "Green"
+msgstr ""
+
+#: styles/color/mint.json
+msgctxt "Style variation name"
+msgid "Mint"
+msgstr ""
+
+#: styles/color/mint.json
+#: styles/color/sunset.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: styles/color/orange.json
+msgctxt "Style variation name"
+msgid "Orange"
+msgstr ""
+
+#: styles/color/purple.json
+msgctxt "Style variation name"
+msgid "Purple"
+msgstr ""
+
+#: styles/color/sunset.json
+msgctxt "Style variation name"
+msgid "Sunset"
+msgstr ""
+
+#: styles/color/Tangerine Glow.json
+msgctxt "Style variation name"
+msgid "Tangerine Glow"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page (No Title / Feature Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page Right Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page Left Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post Right Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Product"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Products by Tag"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages (Full Width) Template"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages Left Sidebar Template"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page Right Sidebar Template"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Products by Category"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Product Catalog"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical background to secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical tertiary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background left"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background right"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal background to secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal tertiary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal background to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bebas Neue"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Josefin Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Jockey One"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Content Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Slider Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
